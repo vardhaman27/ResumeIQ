@@ -1,0 +1,11 @@
+Example Candidate
+Summary
+Entry-level developer interested in backend engineering.
+Education
+B.Tech in Engineering
+Skills
+Python, SQL, Git, Flask
+Projects
+Built a web API for tracking tasks and reduced manual entry by 20%.
+Experience
+Completed an academic software development project.

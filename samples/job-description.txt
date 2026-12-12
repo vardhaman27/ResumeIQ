@@ -1,0 +1,3 @@
+Junior Python Developer
+Required: Python, SQL, Git, REST APIs, Docker and FastAPI.
+Develop reliable backend services and write unit tests.
